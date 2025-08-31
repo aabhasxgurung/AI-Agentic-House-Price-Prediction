@@ -1,0 +1,19 @@
+{
+  "state": {
+    "encoding": "one_hot",
+    "target_transform": "log1p",
+    "scaling": "none",
+    "outliers": "gr_liv_area_rule",
+    "model": "ridge",
+    "hyperparams": {}
+  },
+  "metrics": {
+    "mae": 13128.93718805313,
+    "rmse": 19310.010679487925,
+    "r2": 0.9383266384389091,
+    "details": {
+      "n": 2925,
+      "cv": 5
+    }
+  }
+}

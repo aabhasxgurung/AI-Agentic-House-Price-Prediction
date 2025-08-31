@@ -1,0 +1,6 @@
+import pandas as pd
+
+df = pd.read_csv("data/AmesHousing.csv")
+# pick 50 random houses as inventory
+inventory = df.sample(50, random_state=42)
+inventory.to_csv("data/inventory.csv", index=False)
